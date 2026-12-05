@@ -1,0 +1,11 @@
+{
+  "name": "cabinet-studio",
+  "private": true,
+  "scripts": {
+    "db": "docker compose up -d db",
+    "install:all": "npm --prefix apps/api install && npm --prefix apps/web install",
+    "api": "npm --prefix apps/api run start:dev",
+    "web": "npm --prefix apps/web run dev",
+    "seed:admin": "npm --prefix apps/api run build && npm --prefix apps/api run seed:admin"
+  }
+}
